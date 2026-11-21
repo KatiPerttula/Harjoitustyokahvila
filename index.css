@@ -249,9 +249,30 @@ textarea {
     border-radius: 5px;
     font-family: inherit;
 }
+select {
+    width: 100%;
+}
+
+
 
 textarea {
     resize: vertical;
+}
+
+select {
+    padding: 8px;
+    border: 2px solid #8b6f47;
+    border-radius: 5px;
+    font-size: 16px;
+    font-family: 'Open Sans', sans-serif;
+    background-color: #ffffff;
+    color: #333333;
+    width: 250px;
+}
+
+select:focus {
+    outline: none;
+    border-color: #5c8a3c;
 }
 
 /* OSOITE */
@@ -324,6 +345,13 @@ footer {
     border-radius: 10px;
 }
 
+.kattaus{
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    object-position: center 70%;
+}
+
 .yhteystietokuva {
     display: block;
     max-width: 100%;
@@ -370,6 +398,53 @@ footer {
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
     margin-bottom: 30px;
 }
+/*YKSITYISTILAISUUSOPAKETIT*/
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+caption {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: rgb(16, 80, 10);
+    margin-bottom: 15px;
+}
+
+td:last-child {
+    font-weight: bold;
+}
+
+th {
+    background-color: rgb(16, 80, 10);
+    color: white;
+}
+
+th {
+    background-color: #5d9741;
+    color: white;
+}
+
+th,
+td {
+    padding: 12px;
+    text-align: left;
+}
+
+tbody tr:nth-child(1),
+tbody tr:nth-child(3) {
+    background-color: #a4d692;
+}
+
+tbody tr:nth-child(2) {
+    background-color: #c0eb8f;
+}
+
 
 
 /* MOBIILI */
@@ -384,9 +459,15 @@ footer {
         grid-template-columns: 1fr;
     }
 
+
+    nav {
+        padding: 8px;
+    }
+
     nav a {
-        display: block;
-        margin: 10px 0;
+        display: inline-block;
+        margin: 0 5px;
+        font-size: 0.9rem;
     }
 
     h1 {
@@ -407,4 +488,15 @@ footer {
         width: 100%;
         max-width: 300px;
     }
+
+    .tilaisuudet {
+    grid-template-columns: 1fr;
+    }
+
+    img {
+    max-width: 100%;
+    height: auto;
+    }
+
+
 } 
