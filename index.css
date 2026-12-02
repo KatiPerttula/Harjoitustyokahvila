@@ -436,6 +436,9 @@ tbody tr:nth-child(2) {
     background-color: #c0eb8f;
 }
 
+.taulukko-wrapper {
+    overflow-x: auto;
+}
 
 
 /* MOBIILI */
