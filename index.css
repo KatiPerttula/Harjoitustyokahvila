@@ -497,6 +497,7 @@ tbody tr:nth-child(2) {
     td {
         padding: 8px;
     }
+    }
 
     /* Puhelin */
     @media (max-width: 480px) {
@@ -519,5 +520,4 @@ tbody tr:nth-child(2) {
         }
     }
 
-    
 
